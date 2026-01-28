@@ -1,0 +1,65 @@
+.ajax-section {
+  margin: 20px 0;
+  text-align: center;
+}
+#loadBtn {
+  background: #9c27b0;
+  color: white;
+  padding: 10px 20px;
+}
+.todo-item {
+  transition: opacity 0.3s ease;
+}
+.todo-item.removing {
+  opacity: 0;
+}
+
+#todoList {
+  padding-left: 0;
+}
+
+#todoList li {
+  list-style-type: none;
+}
+
+#todoList li {
+  list-style-type: none !important;
+  padding-left: 0 !important;
+}
+
+#todoList {
+  padding-left: 0;
+}
+
+#todoList li {
+  list-style-type: none;
+  padding: 10px 15px;
+  margin-bottom: 8px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+#todoList li .todo-checkbox {
+  margin-right: 10px;
+}
+
+#todoList li .todo-text {
+  flex-grow: 1;
+}
+
+#todoList li .delete-btn {
+  background-color: #ff6b6b;
+  border: none;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+#todoList li .delete-btn:hover {
+  background-color: #ff3b3b;
+}
